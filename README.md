@@ -137,4 +137,4 @@ uv run python examples/medir_desempenho.py 1000 10000 100000
 
 ## Licença
 
-Ainda não definida.
+Distribuído sob a [licença MIT](LICENSE).
