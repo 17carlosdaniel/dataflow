@@ -1,0 +1,38 @@
+# Ambiente e caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Compilação
+build/
+dist/
+*.egg-info/
+
+# Trabalho local: projetos guardam caminhos do computador; bancos podem ter dados reais.
+# CSV, JSON, XLSX e SQL não são ignorados porque os exemplos sintéticos precisam ser versionados.
+*.dataflow
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+/dados/
+/saidas/
+
+# Segredos
+.env
+.env.*
+.pgpass
+
+# Editor e sistema
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Registros e executáveis
+*.log
+*.exe

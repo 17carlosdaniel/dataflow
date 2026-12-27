@@ -1,0 +1,44 @@
+codigo;nome;cpf;telefone;email;cidade;uf;cadastro;valor;status
+000001;   MARIA    DA SILVA  ;056.931.661-80;+55 11 933257880;íris.souza1@exemplo.com.br;Goiânia;GO;14/02/2018;R$ 31.502,95;Ativo
+000002;joão  dos santos;133.036.758-80;+55 11 984324932;gisele.silva2@exemplo.com.br;Campinas;SP;13/10/2016;R$ 45.813,95;Ativo
+000003;Diego Souza;128.519.747-00;99999-9999;diego.souza3@exemplo.com.br;São Paulo;SP;18/12/2020;R$ 44.242,90;Inativo
+000004;Íris Peixoto;969.059.353-60;;íris.peixoto4@exemplo.com.br;Goiânia;GO;22/03/2019;R$ 27.782,59;Inativo
+000005;Fábio Souza;849.205.989-39;(20) 98888-7777;fábio.souza5@exemplo.com.br;São Paulo;SP;17/09/2021;R$ 28.803,10;Ativo
+000006;Élida Silva;333.279.248-21;(11) 91444-9180;élida.silva6@exemplo.com.br;Goiânia;GO;31/02/2025;R$ 36.397,66;Ativo
+000007;Carla Araújo;255.263.972-03;11952289832;carla.araújo7@exemplo.com.br;São Paulo;SP;29/02/2023;R$ 20.180,16;Inativo
+000008;Fábio Conceição;855.875.412-82;+55 11 957379714;fábio.conceição8@exemplo.com.br;Campinas;SP;03/04/2025;R$ 38.068,95;Inativo
+000009;João Moraes;392.415.327-26;(11) 95442-5945;SEM.ARROBA.exemplo.com;Natal;RN;18/12/2023;R$ 6.112,80;Ativo
+000010;Carla Gonçalves;091.995.434-00;(11) 99244-2133;Joana@Exemplo.COM.BR;Natal;RN;21/04/2025;R$ 4.560,59;Inativo
+000011;Íris Moraes;111.111.111-11;11985397687;íris.moraes11@exemplo.com.br;Natal;RN;27/09/2017;R$ 8.324,77;Inativo
+000012;Gisele Lima;;(11) 91657-1765;gisele.lima12@exemplo.com.br;Goiânia;GO;21/02/2020;R$ 30.752,42;Ativo
+000013;Carla Peixoto;;11925106588;carla.peixoto13@exemplo.com.br;Natal;RN;14/01/2025;R$ 559,18;Inativo
+000014;Élida Moraes;585.952.229-08;+55 11 932910213;élida.moraes14@exemplo.com.br;Campinas;SP;20/05/2015;R$ 1.250,90;Inativo
+000015;Heitor Araújo;164.214.430-44;+55 11 941793222;;São Paulo;SP;26/09/2023;R$ 11.193,25;Inativo
+000016;Diego Conceição;574.600.420-05;+1 212 555 0100;diego.conceição16@exemplo.com.br;Campinas;SP;19/06/2017;R$ 22.454,39;Inativo
+000017;Ana Araújo;023.279.921-09;+55 11 928687770;ana.araújo17@exemplo.com.br;Campinas;SP;14/04/2025;R$ 46.597,88;Ativo
+000018;Bruno Souza;525.967.325-56;+55 11 937390098;bruno.souza18@exemplo.com.br;Natal;RN;19/10/2018;R$ 25.557,03;Ativo
+000019;Élida Lima;560.221.305-81;11986047784;élida.lima19@exemplo.com.br;São Paulo;SP;22/11/2017;R$ 47.365,10;Ativo
+000020;Heitor Moraes;165.721.521-03;+55 11 991876391;heitor.moraes20@exemplo.com.br;Goiânia;GO;23/02/2024;R$ 1.567,74;Ativo
+000021;Élida Souza;520.781.939-92;11999036854;élida.souza21@exemplo.com.br;Natal;RN;14/06/2025;R$ 11.167,88;Inativo
+000022;Fábio Gonçalves;117.290.841-92;+55 11 993017337;fábio.gonçalves22@exemplo.com.br;São Paulo;SP;17/12/2018;R$ 26.714,54;Ativo
+000023;Íris Moraes;143.239.060-05;11963232872;íris.moraes23@exemplo.com.br;São Paulo;SP;17/11/2019;R$ 12.004,01;Ativo
+000024;Bruno Moraes;782.442.540-17;11989606926;bruno.moraes24@exemplo.com.br;Goiânia;GO;15/06/2019;R$ 20.360,02;Inativo
+000025;Heitor Gonçalves;332.404.403-00;11931477793;heitor.gonçalves25@exemplo.com.br;São Paulo;SP;22/07/2017;R$ 2.696,03;Inativo
+000026;Bruno Gonçalves;571.788.275-05;11994762180;bruno.gonçalves26@exemplo.com.br;Natal;RN;26/02/2017;R$ 35.648,99;Inativo
+000027;Íris Souza;952.573.508-74;+55 11 965163955;íris.souza27@exemplo.com.br;Natal;RN;25/02/2021;R$ 49.046,94;Ativo
+000028;Ana Moraes;697.783.084-03;11992196371;ana.moraes28@exemplo.com.br;Natal;RN;20/09/2015;R$ 4.317,06;Inativo
+000029;João Silva;845.770.572-55;(11) 94089-8013;joão.silva29@exemplo.com.br;Campinas;SP;25/04/2017;R$ 33.788,52;Inativo
+000030;Diego Moraes;835.976.498-07;11922222826;diego.moraes30@exemplo.com.br;Goiânia;GO;20/09/2023;R$ 20.256,28;Inativo
+000031;Élida Moraes;806.207.296-78;11966657178;élida.moraes31@exemplo.com.br;São Paulo;SP;26/01/2017;R$ 2.937,37;Ativo
+000032;Ana Lima;948.384.574-21;(11) 91627-2321;ana.lima32@exemplo.com.br;Natal;RN;21/09/2016;R$ 47.082,50;Inativo
+000033;Gisele Lima;264.375.791-29;11927540447;gisele.lima33@exemplo.com.br;Natal;RN;24/02/2022;R$ 29.321,49;Ativo
+000034;Carla Lima;693.812.810-33;+55 11 940810990;carla.lima34@exemplo.com.br;Campinas;SP;16/10/2020;R$ 809,24;Ativo
+000035;Ana Araújo;672.630.738-11;(11) 98841-5057;ana.araújo35@exemplo.com.br;Campinas;SP;28/06/2020;R$ 2.023,79;Ativo
+000036;Fábio Lima;615.295.587-43;(11) 93882-1367;fábio.lima36@exemplo.com.br;Campinas;SP;21/06/2016;R$ 21.508,59;Ativo
+000037;João Moraes;801.287.652-32;(11) 96661-4685;joão.moraes37@exemplo.com.br;Natal;RN;26/03/2023;R$ 33.517,44;Ativo
+000038;Heitor Silva;912.142.446-29;+55 11 984131128;heitor.silva38@exemplo.com.br;Goiânia;GO;22/02/2017;R$ 46.515,22;Ativo
+000039;Carla Lima;767.103.179-86;+55 11 921014743;carla.lima39@exemplo.com.br;Goiânia;GO;16/04/2015;R$ 30.601,78;Inativo
+000040;Élida Silva;070.719.203-03;+55 11 974769221;élida.silva40@exemplo.com.br;Campinas;SP;28/12/2021;R$ 40.818,01;Ativo
+000020;Heitor Moraes;165.721.521-03;+55 11 991876391;heitor.moraes20@exemplo.com.br;Goiânia;GO;23/02/2024;R$ 1.567,74;Ativo
+000021;Élida Souza;520.781.939-92;11999036854;élida.souza21@exemplo.com.br;Natal;RN;14/06/2025;R$ 11.167,88;Inativo
+000022;FÁBIO GONÇALVES;117.290.841-92;+55 11 993017337;;São Paulo;SP;17/12/2018;R$ 26.714,54;Ativo
